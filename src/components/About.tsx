@@ -19,18 +19,19 @@ export default function About() {
             </h2>
             <div className="space-y-5 text-[var(--muted)] leading-relaxed font-light text-[15px] max-w-xl">
               <p>
-                Jsem autorka metody JIH®. Věřím, že každá žena má v sobě víc
-                života, než si zrovna troufá žít — a mojí rolí je jít kus cesty
-                vedle ní, dokud to znovu neuvidí sama.
+                Jsem autorka metody JIH®. Patnáct let ji žiju a&nbsp;předávám dál.
+                Víc než 150 lidí se s&nbsp;ní naučilo pracovat a&nbsp;60 z&nbsp;nich dnes
+                provází další jako specialisté metody JIH®.
               </p>
               <p>
-                Nejsem terapeutka ani kouč. Jsem žena, co je jen o kousek
-                napřed a umí druhou provést kusem cesty zpátky k sobě —
-                doopravdy, beze spěchu, bez návodů ke stažení.
+                Metodu jsem nevymyslela u&nbsp;stolu. Vznikla z&nbsp;toho, co jsem
+                potřebovala sama. Zažila jsem, jak snadné je ztratit se a&nbsp;uvěřit
+                verzi, kterou o&nbsp;tobě má někdo jiný. Proto vím, jak vypadá cesta
+                zpátky.
               </p>
               <p>
-                Věřím v jednoduchost. V malé vědomé kroky. V to, že změna se
-                nemusí odehrát přes noc — ale den za dnem, kousek po kousku.
+                Nejdu před tebou. Jdu vedle tebe. Věřím v&nbsp;jednoduchost
+                a&nbsp;v&nbsp;malé vědomé kroky, den za dnem.
               </p>
             </div>
           </div>
@@ -53,16 +54,16 @@ export default function About() {
         {/* Spodní část — stats + zlatá linka */}
         <div className="border-t border-[var(--cream-dark)] pt-12 grid grid-cols-3 gap-6 text-center max-w-lg">
           <div>
-            <p className="font-heading text-3xl font-semibold text-[var(--gold)]">10+</p>
-            <p className="text-[10px] tracking-widest uppercase text-[var(--muted)] mt-2">let na cestě</p>
+            <p className="font-heading text-3xl font-semibold text-[var(--gold)]">15+</p>
+            <p className="text-[10px] tracking-widest uppercase text-[var(--muted)] mt-2">let s metodou JIH®</p>
           </div>
           <div>
-            <p className="font-heading text-3xl font-semibold text-[var(--gold)]">6</p>
-            <p className="text-[10px] tracking-widest uppercase text-[var(--muted)] mt-2">měsíců spolu</p>
+            <p className="font-heading text-3xl font-semibold text-[var(--gold)]">150+</p>
+            <p className="text-[10px] tracking-widest uppercase text-[var(--muted)] mt-2">vyškolených</p>
           </div>
           <div>
-            <p className="font-heading text-3xl font-semibold italic text-[var(--gold)]">JIH®</p>
-            <p className="text-[10px] tracking-widest uppercase text-[var(--muted)] mt-2">autorská metoda</p>
+            <p className="font-heading text-3xl font-semibold text-[var(--gold)]">60</p>
+            <p className="text-[10px] tracking-widest uppercase text-[var(--muted)] mt-2">specialistů</p>
           </div>
         </div>
 
