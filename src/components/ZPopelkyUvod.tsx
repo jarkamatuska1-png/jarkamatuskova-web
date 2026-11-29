@@ -24,10 +24,21 @@ export default function ZPopelkyUvod() {
             <span className="text-[var(--gold)] font-medium">na královnu</span>
           </h1>
 
-          <p className="font-heading italic text-xl md:text-2xl text-[var(--foreground)] leading-snug mb-12">
+          <p className="font-heading italic text-xl md:text-2xl text-[var(--foreground)] leading-snug mb-10">
             Ne proto, abys byla vidět.<br />
             Ale proto, abys viděla.
           </p>
+
+          {/* Kým jsem — Jarčina věta, 29. 11. 2026 */}
+          <div className="border-l-2 border-[var(--gold)] pl-5 mb-12">
+            <p className="text-[10px] tracking-[0.45em] uppercase text-[var(--gold)] mb-3">
+              Kým jsem
+            </p>
+            <p className="text-base md:text-lg text-[var(--foreground)] leading-relaxed font-light">
+              Vím, kdo jsem, a&nbsp;vím, kdo jsi ty. A&nbsp;věř, že kdybys viděla to,
+              co vidím já, nikdy bys o&nbsp;sobě nepochybovala.
+            </p>
+          </div>
 
           <div className="flex flex-col items-start gap-3">
             <a
