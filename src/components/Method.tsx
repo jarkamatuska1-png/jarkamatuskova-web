@@ -1,23 +1,31 @@
 import Link from "next/link";
 
+// Čtyři kroky a texty podle Jarčina popisu metody (schválila 29. 11. 2026,
+// jih-core/moje-cesta/web-jarkamatuskova-navrh-HLAVNI.md).
 const pillars = [
   {
     number: "01",
-    title: "Návrat k sobě",
+    title: "Hledám začátek",
     description:
-      "Zastavit se a znovu slyšet vlastní hlas pod tím vším, co se přes něj za ta léta navrstvilo.",
+      "Nezačínám uprostřed. Hledám začátek příběhu, protože právě tam to celé vzniklo.",
   },
   {
     number: "02",
-    title: "Vědomé kroky",
+    title: "Pojmenuju, co vnímám",
     description:
-      "Učíš se všímat si vlastních postojů a myšlenek a dělat malá rozhodnutí z pravdy, ne ze zvyku a sevření.",
+      "Z tvé energie vnímám, kde začal tvůj problém nebo to, co tě tíží. Začátek může ležet hluboko v minulosti, v tom, co žiješ teď, i v tom, co tě teprve čeká. Jdu tam, kde je.",
   },
   {
     number: "03",
-    title: "Cesta, ne zásah",
+    title: "Čistá energie",
     description:
-      "JIH® není rychlé řešení ani jednorázový zážitek. Je to způsob, jak jít životem — a proto dává čas, ne sliby.",
+      "Jakmile pojmenuju, co vnímám, nahradí to čistá energie a vznikne místo pro nové nastavení. Boží silou se uvolní to, co ti bránilo žít v dostatku.",
+  },
+  {
+    number: "04",
+    title: "Tvoje JO AHA",
+    description:
+      "Pracuju já. Ty nemusíš nic znovu prožívat a nebolí to. Jsi u toho kvůli svému JO AHA, té chvíli, kdy pochopíš.",
   },
 ];
 
@@ -25,7 +33,7 @@ export default function Method() {
   return (
     <section id="metoda-jih" className="py-28 bg-[var(--cream)]">
       <div className="max-w-6xl mx-auto px-6">
-        <div className="text-center mb-20">
+        <div className="text-center mb-12">
           <p className="text-xs tracking-[0.4em] uppercase text-[var(--gold)] mb-5">
             Metoda
           </p>
@@ -33,10 +41,17 @@ export default function Method() {
             Co je <span className="text-[var(--gold)]">JIH®</span>
           </h2>
           <p className="text-lg text-[var(--muted)] max-w-2xl mx-auto leading-relaxed font-light">
-            Metoda JIH® je můj způsob, jak provázet ženu zpátky k sobě. Vědomě a
-            beze spěchu si všímáš vlastních postojů a myšlenek a učíš se žít
-            z pravdy místo ze sevření. Ne rychlá změna — cesta, která má čas.
+            Metoda JIH® je způsob, jak objevit v&nbsp;sobě hlubokou pravdu
+            a&nbsp;přijmout dostatek a&nbsp;prosperitu ve vztazích, v&nbsp;práci,
+            v&nbsp;penězích i&nbsp;v&nbsp;péči o&nbsp;své tělo a&nbsp;zdraví.
           </p>
+          <p className="text-base text-[var(--muted)] max-w-2xl mx-auto leading-relaxed font-light mt-6">
+            JIH znamená <strong className="font-medium text-[var(--foreground)]">Jasné Informace Hned</strong>.
+            Jasná informace od Boha pro ženu, která chce poznat sebe sama.
+          </p>
+          <h3 className="font-heading text-2xl md:text-3xl font-semibold text-[var(--foreground)] mt-16 italic">
+            Jak metoda JIH® funguje
+          </h3>
         </div>
 
         <div className="max-w-2xl mx-auto space-y-0 mb-20">
@@ -77,8 +92,9 @@ export default function Method() {
             </a>
           </p>
           <p className="text-[var(--muted)] text-xs font-light max-w-xl mx-auto mt-10 leading-relaxed">
-            Interní certifikace JIH® není zdravotní služba ani státní odborná
-            kvalifikace.
+            Metoda JIH® je autorský seberozvojový přístup. Není zdravotní službou
+            ani psychoterapií a&nbsp;péči lékaře nebo psychologa nenahrazuje.
+            Interní certifikace JIH® není státní odborná kvalifikace.
           </p>
         </div>
       </div>
