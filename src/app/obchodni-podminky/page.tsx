@@ -38,7 +38,7 @@ export default function ObchodniPodminkyPage() {
 
             <h2 className="font-heading text-2xl font-semibold text-[var(--foreground)] pt-6">I. Důležité pojmy</h2>
             <ul className="space-y-3 list-none pl-0">
-              <li><strong className="text-[var(--foreground)] font-medium">Poskytovatel:</strong> Jaroslava Matušková, zapsaná v živnostenském rejstříku, IČ: 72664843, DIČ: 6653051416, sídlo: Jimlín 230, Jimlín 44001, tel.: +420 774 420 251, e-mail: matuskova@freli.cz</li>
+              <li><strong className="text-[var(--foreground)] font-medium">Poskytovatel:</strong> freli s.r.o., IČ: 03927385, sídlo: Jimlín 230, 440 01 Jimlín, tel.: +420 774 420 251, e-mail: matuskova@freli.cz</li>
               <li><strong className="text-[var(--foreground)] font-medium">Uživatel:</strong> Ten, kdo uzavře s Poskytovatelem Smlouvu ohledně Produktu. Může být podnikatel nebo Spotřebitel.</li>
               <li><strong className="text-[var(--foreground)] font-medium">Produkt:</strong> Online kurz, webinář, e-book nebo jiný produkt s digitálním obsahem, který je předmětem Smlouvy.</li>
               <li><strong className="text-[var(--foreground)] font-medium">Smlouva:</strong> Smlouva o poskytování digitálního obsahu uzavíraná mezi Poskytovatelem a Uživatelem. Tvoří ji Objednávka, potvrzení Objednávky a tyto OP.</li>
@@ -76,7 +76,7 @@ export default function ObchodniPodminkyPage() {
             <h2 className="font-heading text-2xl font-semibold text-[var(--foreground)] pt-6">IX. Závěrečná ustanovení</h2>
             <p>Tyto obchodní podmínky jsou platné a účinné od 25. 5. 2018. Poskytovatel si vyhrazuje právo tyto podmínky měnit. Veškeré smluvní vztahy se řídí právním řádem České republiky. Případné spory budou řešeny příslušnými soudy ČR.</p>
 
-            <p className="text-sm text-[var(--muted)]/60 pt-4">Jaroslava Matušková — FRELI S.R.O., Jimlín 230, 440 01 Jimlín, IČ: 72664843</p>
+            <p className="text-sm text-[var(--muted)]/60 pt-4">freli s.r.o., Jimlín 230, 440 01 Jimlín, IČ: 03927385</p>
           </article>
 
           <div className="mt-16 pt-10 border-t border-[var(--cream-dark)]">

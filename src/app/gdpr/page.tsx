@@ -39,7 +39,7 @@ export default function GdprPage() {
             <p>Dobrý den, jmenujeme se Jarka a Ivan Matuškovi a naše firma <strong className="text-[var(--foreground)] font-medium">FRELI S.R.O.</strong>, sídlo: Jimlín 230, Jimlín 440 01, jedná v rámci své nebo jiné podnikatelské činnosti (dále jen „Poskytovatel" / „Prodávající"). Pokud jste naším zákazníkem, účastníkem našich webinářů nebo návštěvníky těchto stránek, svěřujete nám své osobní údaje. Přečtěte si, jak je chráníme a jaká máte práva v souvislosti s GDPR.</p>
 
             <h2 className="font-heading text-2xl font-semibold text-[var(--foreground)] pt-6">Kdo je správce?</h2>
-            <p>Správcem vašich osobních údajů je <strong className="text-[var(--foreground)] font-medium">freli s.r.o.</strong>, jednající v rámci své obchodní nebo jiné podnikatelské činnosti. Provozuje webové stránky www.jarkamatuskova.cz, www.metodajih.cz a www.protvujbyznys.cz.</p>
+            <p>Správcem vašich osobních údajů je <strong className="text-[var(--foreground)] font-medium">freli s.r.o.</strong>, IČ: 03927385, se sídlem Jimlín 230, 440 01 Jimlín, jednající v rámci své obchodní nebo jiné podnikatelské činnosti. Provozuje webové stránky www.jarkamatuskova.cz, www.metodajih.cz a www.protvujbyznys.cz.</p>
 
             <h2 className="font-heading text-2xl font-semibold text-[var(--foreground)] pt-6">Jak nás můžete kontaktovat?</h2>
             <p>Pokud budete mít jakékoliv otázky či připomínky, kontaktujte naši zákaznickou podporu:</p>
