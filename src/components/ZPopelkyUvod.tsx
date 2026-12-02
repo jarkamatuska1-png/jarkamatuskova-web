@@ -40,14 +40,25 @@ export default function ZPopelkyUvod() {
             </p>
           </div>
 
+          {/* První krok = webinář zdarma (Jarka 2. 12. 2026, verze A); knížka zůstává jako tichý dárek. */}
           <div className="flex flex-col items-start gap-3">
             <a
-              href="/vety"
+              href="/webinar"
               className="inline-block px-10 py-4 bg-[var(--gold)] text-white text-[10px] tracking-[0.3em] uppercase font-medium hover:bg-[var(--gold-dark)] transition-colors duration-300 text-center"
             >
-              Začni knížkou Věty, které nás řídí
+              Přijď na webinář zdarma
             </a>
-            <p className="text-[13px] text-[var(--muted)] font-light">Je to dárek pro tebe.</p>
+            <p className="text-[15px] text-[var(--foreground)] font-light leading-relaxed">
+              Ve středu 20.&nbsp;ledna v&nbsp;19:00 ti ukážu, kudy vede cesta z&nbsp;popelky na královnu.
+              Online, klidně z&nbsp;gauče.
+            </p>
+            <p className="mt-4 text-[13px] text-[var(--muted)] font-light italic">
+              Nechce se ti čekat? Začni hned{" "}
+              <a href="/vety" className="underline decoration-[var(--gold)] underline-offset-4 hover:text-[var(--gold-dark)]">
+                knížkou Věty, které nás řídí
+              </a>
+              . Je to dárek pro tebe.
+            </p>
           </div>
 
         </div>
