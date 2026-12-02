@@ -83,7 +83,7 @@ export default function ZPopelkyCesta() {
 
         {/* Popelka */}
         <h2 className="font-heading text-3xl md:text-4xl font-semibold text-[var(--navy)] leading-tight mb-8">
-          Vítej ve světě, kde popelka v tobě už je vážně dost upracovaná, uplakaná a ubolená.
+          Vítej ve světě, kde popelka v tobě už je dost upracovaná, uplakaná a ubolená.
         </h2>
         <div className="space-y-5">
           <p>
@@ -129,7 +129,7 @@ export default function ZPopelkyCesta() {
 
         {/* Pět oříšků */}
         <h2 className="font-heading text-3xl md:text-4xl font-semibold text-[var(--navy)] leading-tight mb-8">
-          Popelka v tobě už vážně potřebuje své tři oříšky.{" "}
+          Popelka v tobě už potřebuje své tři oříšky.{" "}
           <span className="italic text-[var(--gold)]">Já ti jich nabízím rovnou pět.</span>
         </h2>
         <div className="space-y-5">

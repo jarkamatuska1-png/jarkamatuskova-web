@@ -13,20 +13,20 @@ export default function OsobniVedeni() {
 
         {/* Nadpis */}
         <h2 className="font-heading text-4xl md:text-5xl lg:text-[3.5rem] font-semibold text-[var(--foreground)] leading-[1.15] mb-12">
-          Helena je příběh.{" "}
-          <span className="italic text-[var(--gold)]">Tohle jsem já.</span>
+          Cesta je tvoje.{" "}
+          <span className="italic text-[var(--gold)]">Kus jí půjdu s tebou.</span>
         </h2>
 
         {/* Text */}
         <div className="space-y-6 text-[var(--muted)] leading-relaxed font-light text-[16px] md:text-[17px]">
           <p>
-            Možná tě Helena chytila proto, žes v ní na chvíli zahlédla kus sebe.
-            To ticho po dni, kdy zůstaneš sama se sebou a s tou větou, co nejde
-            umlčet — tohle přece nemůže být všechno.
+            Možná jsi v popelce na chvíli zahlédla kus sebe. To ticho po dni, kdy
+            zůstaneš sama se sebou a s tou větou, co nejde umlčet — tohle přece
+            nemůže být všechno.
           </p>
           <p>
-            Na tu větu ti odpověď v příběhu nedám. Ale kus cesty vedle tebe jít
-            můžu. Doopravdy.
+            Na tu větu ti odpověď v článku ani ve videu nedám. Ale kus cesty vedle
+            tebe jít můžu. Doopravdy.
           </p>
           <p>
             Říkám tomu osobní vedení. Šest měsíců, jen ty a já. Ne kurz, ne
