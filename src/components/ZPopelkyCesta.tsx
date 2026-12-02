@@ -50,7 +50,7 @@ const etapy: Etapa[] = [
     cislo: 4,
     nazev: "Tvoření",
     kurz: "Vědomé tvoření vlastní reality",
-    text: "Přestaneš jen reagovat a začneš svůj život vědomě tvořit.",
+    text: "Tvá síla se nadechne a ty opustíš staré návyky, postoje a získáš svobodu. Krok za krokem. Vědomě a s jistotou rodící se královny, která si stoupá na svůj trůn.",
     barva: "#3F7A7A",
     kdy: "12 týdnů, 19 900 Kč. Další běh v březnu 2027.",
     cekaci: { etapa: "tvoreni", tlacitko: "Chci vědět první", nazev: "Vědomé tvoření" },
