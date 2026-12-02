@@ -4,7 +4,6 @@ import ZPopelkyCesta from "@/components/ZPopelkyCesta";
 import ZPopelkyZaver from "@/components/ZPopelkyZaver";
 import About from "@/components/About";
 import Method from "@/components/Method";
-import HelenaBridge from "@/components/HelenaBridge";
 import OsobniVedeni from "@/components/OsobniVedeni";
 import Testimonials from "@/components/Testimonials";
 import Blog from "@/components/Blog";
@@ -48,7 +47,6 @@ export default function Home() {
         <ZPopelkyCesta />
         <About />
         <Method />
-        <HelenaBridge />
         <OsobniVedeni />
         <Testimonials />
         <Blog />

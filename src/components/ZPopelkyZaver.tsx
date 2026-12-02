@@ -1,4 +1,5 @@
 // Závěr úvodní stránky cesty „Z popelky na královnu“ (schválila Jarka 25. 10. 2026).
+// První krok = webinář zdarma (Jarka 28. 10. a 2. 12. 2026).
 export default function ZPopelkyZaver() {
   return (
     <section className="py-28 bg-[var(--cream)]">
@@ -16,15 +17,15 @@ export default function ZPopelkyZaver() {
         </h2>
 
         <p className="text-[var(--muted)] font-light leading-relaxed mb-12 text-[16px]">
-          Začni u vět, které v sobě nosíš. Knížka Věty, které nás řídí je dárek pro tebe.
-          A od 2. listopadu ti každý den ukážu jednu z nich.
+          Začni u webináře zdarma. Ve středu 20. ledna 2027 v 19:00 ti ukážu, podle jakých vět
+          žiješ a kudy vede cesta ven.
         </p>
 
         <a
-          href="/vety"
+          href="/webinar"
           className="inline-block px-12 py-4 bg-[var(--gold)] text-white text-[10px] tracking-[0.35em] uppercase font-medium hover:bg-[var(--gold-dark)] transition-all duration-300"
         >
-          Chci knížku
+          Chci na webinář
         </a>
 
         <p className="font-heading italic text-2xl text-[var(--navy)] mt-12">Jarka</p>

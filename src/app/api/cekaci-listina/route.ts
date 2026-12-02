@@ -2,8 +2,9 @@ import { NextRequest, NextResponse } from "next/server";
 import { guard, isValidEmail, cleanText } from "@/lib/apiGuard";
 
 // Čekací listina na etapy cesty „Z popelky na královnu“ (úvodní stránka, karty etap).
-// Dveře do Narovnání se otevírají 4× do roka na 7 dní, skupina Přehledu startuje
-// 4× do roka. Kdo se zapíše, dostane štítek podle etapy a Jarka mu napíše jako první.
+// Kdo se zapíše, dostane štítek podle etapy a Jarka mu napíše jako první.
+// Etapy a kurzy (Jarka 2. 12. 2026): narovnani = Síla tvého života, prehled = AKD,
+// tvoreni = Vědomé tvoření vlastní reality, skola = Škola pro budoucí specialisty.
 // Seznam 32 = „Čekací listina – cesta Z popelky na královnu“ (založen 25. 10. 2026).
 const ECOMAIL_LIST_CEKACI = 32;
 
@@ -11,6 +12,7 @@ const ETAPY: Record<string, string> = {
   narovnani: "ceka-narovnani",
   prehled: "ceka-prehled",
   tvoreni: "ceka-tvoreni",
+  skola: "ceka-skola",
 };
 
 export async function POST(req: NextRequest) {

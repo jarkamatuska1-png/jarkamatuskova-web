@@ -10,7 +10,7 @@ export default function CekaciListina({
   tlacitko,
   nazev,
 }: {
-  etapa: "narovnani" | "prehled" | "tvoreni";
+  etapa: "narovnani" | "prehled" | "tvoreni" | "skola";
   tlacitko: string;
   nazev: string;
 }) {
