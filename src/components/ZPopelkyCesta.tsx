@@ -99,7 +99,7 @@ export default function ZPopelkyCesta() {
 
         {/* Královna */}
         <h2 className="font-heading text-3xl md:text-4xl font-semibold text-[var(--navy)] leading-tight mb-8">
-          Vítej ve světě <span className="italic text-[var(--gold)]">královny.</span>
+          Objev svět <span className="italic text-[var(--gold)]">královny.</span>
         </h2>
         <div className="space-y-5">
           <p>Zapomeň na nadutost a nadřazenost. Tahle královna ví.</p>
