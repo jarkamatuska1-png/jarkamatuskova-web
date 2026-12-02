@@ -37,9 +37,18 @@ export default function OsobniVedeni() {
           <p>
             Nebudu ti tvrdit, že to bude lehké. Přestat držet všechno silou,
             vrátit se k sobě, žít z pravdy místo ze sevření — to chce odvahu a
-            čas. Proto šest měsíců, ne víkend — a dvacet tisíc měsíčně. A proto jen
-            pár žen najednou — víc
+            čas. Proto šest měsíců, ne víkend. A proto jen pár žen najednou — víc
             jich vézt doopravdy neumím a nechci předstírat, že jo.
+          </p>
+          <p>
+            Celých šest měsíců NAPLNO stojí 109 000 Kč. Když chceš jít měsíc po
+            měsíci, je to 20 000 Kč za měsíc.
+          </p>
+          <p>
+            A jestli podnikáš a máš rozjetý nebo rozmyšlený vlastní byznysový
+            projekt, můžu tě stejně osobně vést i v něm. Říkám tomu Mentální
+            byznys. Hledáme spolu, co ti v hlavě brání, aby tvůj byznys mohl
+            dýchat a růst. Platí pro něj totéž co pro osobní vedení.
           </p>
         </div>
 
