@@ -41,7 +41,7 @@ const etapy: Etapa[] = [
     cislo: 3,
     nazev: "Přehled",
     kurz: "AKD · Automatická kresba diagnostická",
-    text: "Tvoje vlastní kresba ti ukáže, kde na své cestě stojíš a co tě drží. Uvidíš to černé na bílém.",
+    text: "Jedinečná technika, kde nezáleží na tom, jak umíš nebo neumíš kreslit. Tady se láme chleba. Odevzdáš nefunkční a obnovíš prosperitu. Ty sama. Se mnou a bezpečně.",
     barva: "#9AAA8C",
     kdy: "4 týdny, 7 900 Kč. Další běh v únoru 2027.",
     cekaci: { etapa: "prehled", tlacitko: "Chci vědět první", nazev: "AKD" },
