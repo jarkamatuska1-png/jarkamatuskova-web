@@ -91,6 +91,19 @@ export const TEMATA: {
   popis: string;
   /** Náhled při sdílení, 1200×628. Když chybí, použije se sdílený náhled webu. */
   ogImage?: string;
+  /**
+   * Rozcestník tématu (od 3. 12. 2026, podle klíčovky v jih-core/seo/klicovka.md).
+   * Když je vyplněný, stránka tématu je hlavní stránka o tématu pro Google:
+   * vlastní titulek a popis, úvodní text, doporučený první článek a odkaz ven.
+   * Články v tématu pak pod textem odkazují zpátky sem. Texty článků se nemění.
+   */
+  rozcestnik?: {
+    seoTitulek: string;
+    seoPopis: string;
+    uvod: string[];
+    zacniTady: string;
+    odkazVen?: { text: string; href: string; popisek: string };
+  };
 }[] = [
   {
     slug: "prestat-se-obetovat",
@@ -119,6 +132,22 @@ export const TEMATA: {
     nazev: "Metoda JIH®",
     popis:
       "Odkud se metoda JIH® vzala, jak se s ní pracuje a co s ní jde odhalit. Napsané autorkou, ne z brožury.",
+    rozcestnik: {
+      seoTitulek: "Metoda JIH® — co to je a jak pomáhá | Jarka Matušková",
+      seoPopis:
+        "Metoda JIH® je autorská metoda vědomého vnímání emocí, postojů a souvislostí života. Odkud se vzala, jak se s ní pracuje a kde najdeš specialistku.",
+      uvod: [
+        "Terapeutická metoda JIH® – Jasné Informace Hned je výsledek víc jak patnáctileté práce na sobě.",
+        "Název v sobě nese podstatu metody, kterou používám při své práci s klientem. Jasné Informace dostávám hned díky vnímání emocí a vnímání nekonečného času v přítomnosti. Díky tomu nacházím úplný začátek problému, který je tímto objasněn a může být nahrazen čistou energií podobnou té při narození. Díky tomu se daná situace už nemusí opakovat.",
+        "Tady na blogu najdeš moje texty o metodě od roku 2016 až po dnešek. Je na nich vidět, jak jsem rostla já i ona.",
+      ],
+      zacniTady: "co-je-metoda-jih",
+      odkazVen: {
+        popisek: "Celá metoda, kurzy a specialistky, které s ní pracují",
+        text: "metodajih.cz",
+        href: "https://www.metodajih.cz/?utm_source=jarkamatuskova&utm_medium=web&utm_campaign=tema-metoda-jih",
+      },
+    },
   },
   {
     slug: "byznys-a-duchovni-cesta",
