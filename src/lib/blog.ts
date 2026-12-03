@@ -137,7 +137,7 @@ export const TEMATA: {
       seoPopis:
         "Metoda JIH® je autorská metoda vědomého vnímání emocí, postojů a souvislostí života. Odkud se vzala, jak se s ní pracuje a kde najdeš specialistku.",
       uvod: [
-        "Terapeutická metoda JIH® – Jasné Informace Hned je výsledek víc jak pětileté práce na sobě.",
+        "Terapeutická metoda JIH® – Jasné Informace Hned je výsledek víc jak patnáctileté práce na sobě.",
         "Název v sobě nese podstatu metody, kterou používám při své práci s klientem. Jasné Informace dostávám hned díky vnímání emocí a vnímání nekonečného času v přítomnosti. Díky tomu nacházím úplný začátek problému, který je tímto objasněn a může být nahrazen čistou energií podobnou té při narození. Díky tomu se daná situace už nemusí opakovat.",
         "Tady na blogu najdeš moje texty o metodě od roku 2016 až po dnešek. Je na nich vidět, jak jsem rostla já i ona.",
       ],
