@@ -91,6 +91,15 @@ export default function Method() {
               Najdi si specialistku metody JIH® ve svém okolí
             </a>
           </p>
+          <p className="text-[var(--muted)] text-sm font-light mt-4">
+            Odkud se metoda vzala a co s ní jde odhalit?{" "}
+            <Link
+              href="/blog/tema/metoda-jih"
+              className="text-[var(--gold)] underline underline-offset-4 hover:text-[var(--foreground)] transition-colors"
+            >
+              Moje texty o metodě JIH®
+            </Link>
+          </p>
           <p className="text-[var(--muted)] text-xs font-light max-w-xl mx-auto mt-10 leading-relaxed">
             Metoda JIH® je autorský seberozvojový přístup. Není zdravotní službou
             ani psychoterapií a&nbsp;péči lékaře nebo psychologa nenahrazuje.

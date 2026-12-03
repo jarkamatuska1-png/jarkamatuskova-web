@@ -20,14 +20,15 @@ export async function generateMetadata({
   const tema = temaPodleSlugu(slug);
   if (!tema) return {};
   const url = `${ZAKLAD}/blog/tema/${slug}`;
-  const titulek = `${tema.nazev} | Jarka Matušková`;
+  const titulek = tema.rozcestnik?.seoTitulek ?? `${tema.nazev} | Jarka Matušková`;
+  const popis = tema.rozcestnik?.seoPopis ?? tema.popis;
   return {
-    title: titulek,
-    description: tema.popis,
+    title: { absolute: titulek },
+    description: popis,
     alternates: { canonical: url },
     openGraph: {
       title: titulek,
-      description: tema.popis,
+      description: popis,
       url,
       siteName: "Jarka Matušková",
       locale: "cs_CZ",
@@ -44,7 +45,7 @@ export async function generateMetadata({
     twitter: {
       card: "summary_large_image",
       title: titulek,
-      description: tema.popis,
+      description: popis,
       images: [tema.ogImage ?? "/opengraph-image.jpg"],
     },
   };
@@ -60,6 +61,8 @@ export default async function StrankaTematu({
   if (!tema) notFound();
 
   const clanky = clankyTematu(slug);
+  const rozcestnik = tema.rozcestnik;
+  const zacni = rozcestnik ? clanky.find((p) => p.slug === rozcestnik.zacniTady) : undefined;
 
   // Drobečková navigace pro Google — ať je vidět, že téma patří pod blog.
   const jsonLd = {
@@ -115,9 +118,43 @@ export default async function StrankaTematu({
             <h1 className="font-heading text-4xl md:text-5xl font-semibold text-[var(--foreground)] mb-6 leading-tight">
               {tema.nazev}
             </h1>
-            <p className="text-[var(--muted)] font-light leading-relaxed text-[17px]">
-              {tema.popis}
-            </p>
+            {rozcestnik ? (
+              <div className="space-y-5 text-[var(--muted)] font-light leading-relaxed text-[17px]">
+                {rozcestnik.uvod.map((odstavec, i) => (
+                  <p key={i}>{odstavec}</p>
+                ))}
+              </div>
+            ) : (
+              <p className="text-[var(--muted)] font-light leading-relaxed text-[17px]">
+                {tema.popis}
+              </p>
+            )}
+            {rozcestnik && (
+              <div className="mt-10 space-y-4">
+                {zacni && (
+                  <p className="text-[var(--foreground)] font-light">
+                    <span className="text-xs tracking-[0.25em] uppercase text-[var(--gold)] mr-3">Začni tady</span>
+                    <Link
+                      href={`/blog/${zacni.slug}`}
+                      className="font-heading text-lg font-semibold hover:text-[var(--gold)] transition-colors border-b border-[var(--cream-dark)] hover:border-[var(--gold)] pb-0.5"
+                    >
+                      {zacni.title}
+                    </Link>
+                  </p>
+                )}
+                {rozcestnik.odkazVen && (
+                  <p className="text-[var(--muted)] font-light">
+                    {rozcestnik.odkazVen.popisek}:{" "}
+                    <a
+                      href={rozcestnik.odkazVen.href}
+                      className="text-[var(--foreground)] hover:text-[var(--gold)] transition-colors border-b border-[var(--gold)] pb-0.5"
+                    >
+                      {rozcestnik.odkazVen.text} →
+                    </a>
+                  </p>
+                )}
+              </div>
+            )}
             <p className="text-[var(--muted)] text-sm font-light mt-6">
               {clanky.length === 1 ? "1 článek" : clanky.length < 5 ? `${clanky.length} články` : `${clanky.length} článků`}
             </p>

@@ -269,6 +269,22 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
             })}
           </article>
 
+          {/* Odkaz na rozcestník tématu (od 3. 12. 2026). Text článku se nemění —
+              staré články zůstávají, jak jsou; jen se z nich dá dojít na přehled. */}
+          {tema?.rozcestnik && (
+            <div className="mt-14 border-l-2 border-[var(--gold)] pl-6 py-1">
+              <p className="text-[var(--muted)] font-light leading-relaxed">
+                Celý přehled o tématu najdeš tady:{" "}
+                <Link
+                  href={`/blog/tema/${tema.slug}`}
+                  className="text-[var(--foreground)] hover:text-[var(--gold)] transition-colors border-b border-[var(--gold)] pb-0.5"
+                >
+                  {tema.nazev} — co to je a jak pomáhá →
+                </Link>
+              </p>
+            </div>
+          )}
+
           {/* Share */}
           <div className="mt-16 pt-10 border-t border-[var(--cream-dark)]">
             <ShareButtons slug={slug} title={post.title} />
