@@ -51,18 +51,12 @@ export default function ObchodniPodminkyPage() {
             <p>Produkt se objednává přes webové rozhraní odesláním řádně vyplněného elektronického objednávkového formuláře. Před odesláním lze zkontrolovat a změnit vyplněné údaje. Stisknutím tlačítka „Objednávka zavazující k platbě" je objednávka odeslána a smlouva uzavřena. Potvrzení o uzavření smlouvy je zasláno e-mailem.</p>
 
             <h2 className="font-heading text-2xl font-semibold text-[var(--foreground)] pt-6">IV. Cena a způsob platby</h2>
-            <p>Ceny jsou uvedeny na webu včetně DPH. Cenu lze uhradit:</p>
-            <ul className="space-y-1 list-disc pl-5">
-              <li>bankovním převodem na účet Poskytovatele</li>
-              <li>online platebními kartami (VISA, MasterCard, Maestro)</li>
-              <li>rychlým online převodem</li>
-            </ul>
-            <p>Online platby jsou zpracovávány přes platební bránu <strong className="text-[var(--foreground)] font-medium">Stripe Payments Europe, Limited</strong> (Irsko, č. IE513174). V případě platby na splátky se Uživatel zavazuje zaplatit všechny splátky.</p>
+            <p>Ceny jsou uvedeny na webu včetně DPH. Cena se hradí <strong className="text-[var(--foreground)] font-medium">bankovním převodem</strong> na účet Poskytovatele podle platebních údajů, které Uživatel obdrží e-mailem po odeslání Objednávky. Platba kartou ani přes platební bránu není k dispozici. V případě platby na splátky se Uživatel zavazuje zaplatit všechny splátky.</p>
 
             <h2 className="font-heading text-2xl font-semibold text-[var(--foreground)] pt-6">V. Zpřístupnění digitálního obsahu</h2>
             <p>Online kurzy objednané od 30. 11. 2026 Poskytovatel zpřístupňuje v online Knihovně na adrese <a href="https://klub.jarkamatuskova.cz" className="text-[var(--gold)] hover:text-[var(--gold-dark)]">klub.jarkamatuskova.cz</a>. E-booky, webináře a další digitální produkty Poskytovatel zpřístupňuje v Knihovně nebo zasláním odkazu či přílohy na e-mail uvedený v Objednávce. Způsob zpřístupnění je uveden v nabídce konkrétního Produktu.</p>
             <p>Do Knihovny se Uživatel přihlašuje jednorázovým kódem nebo odkazem zaslaným na e-mail uvedený v Objednávce. Podrobnosti o přihlášení a používání Knihovny stanoví <a href="https://klub.jarkamatuskova.cz/podminky" className="text-[var(--gold)] hover:text-[var(--gold-dark)]">Podmínky užívání online Knihovny</a>.</p>
-            <p>U digitálního obsahu zpřístupňovaného v Knihovně zřizuje Poskytovatel přístup ručně. Přístup zřídí do tří pracovních dnů od potvrzení úplné úhrady při online platbě nebo od připsání celé ceny na účet Poskytovatele při bankovním převodu. Má-li být obsah zpřístupněn Spotřebiteli před uplynutím zákonné lhůty pro odstoupení, vyžádá si Poskytovatel předem jeho výslovný souhlas podle článku VII. Pokud Spotřebitel tento souhlas neudělí, Poskytovatel obsah zpřístupní do tří pracovních dnů ode dne, kdy jsou splněny obě podmínky, tedy úplná úhrada ceny a uplynutí lhůty pro odstoupení od smlouvy.</p>
+            <p>U digitálního obsahu zpřístupňovaného v Knihovně zřizuje Poskytovatel přístup ručně. Přístup zřídí do tří pracovních dnů od připsání celé ceny na účet Poskytovatele. Má-li být obsah zpřístupněn Spotřebiteli před uplynutím zákonné lhůty pro odstoupení, vyžádá si Poskytovatel předem jeho výslovný souhlas podle článku VII. Pokud Spotřebitel tento souhlas neudělí, Poskytovatel obsah zpřístupní do tří pracovních dnů ode dne, kdy jsou splněny obě podmínky, tedy úplná úhrada ceny a uplynutí lhůty pro odstoupení od smlouvy.</p>
 
             <h2 className="font-heading text-2xl font-semibold text-[var(--foreground)] pt-6">VI. Autorská práva</h2>
             <p>Digitální obsah Produktu je autorským dílem Poskytovatele. Je zpřístupněn Uživateli pro jeho osobní potřebu. Bez předchozího výslovného písemného souhlasu Poskytovatele jej nelze dále šířit ani umožnit jeho užití dalším osobám. Porušení autorských práv je postižitelné dle autorského zákona a trestněprávních předpisů.</p>
@@ -78,7 +72,7 @@ export default function ObchodniPodminkyPage() {
             <p>Pokud se spotřebitelský spor nepodaří vyřešit přímo s Poskytovatelem, může Spotřebitel podat návrh na mimosoudní řešení sporu u České obchodní inspekce (<a href="https://coi.gov.cz/mimosoudni-reseni-spotrebitelskych-sporu-adr/" className="text-[var(--gold)] hover:text-[var(--gold-dark)]" target="_blank" rel="noopener noreferrer">mimosoudní řešení spotřebitelských sporů u ČOI</a>).</p>
 
             <h2 className="font-heading text-2xl font-semibold text-[var(--foreground)] pt-6">IX. Závěrečná ustanovení</h2>
-            <p>Toto znění obchodních podmínek je účinné od 1. 12. 2026 (předchozí znění platilo od 25. 5. 2018). Poskytovatel si vyhrazuje právo tyto podmínky měnit. Veškeré smluvní vztahy se řídí právním řádem České republiky. Případné spory budou řešeny příslušnými soudy ČR.</p>
+            <p>Toto znění obchodních podmínek je účinné od 8. 12. 2026 (předchozí znění platila od 1. 12. 2026 a od 25. 5. 2018). Poskytovatel si vyhrazuje právo tyto podmínky měnit. Veškeré smluvní vztahy se řídí právním řádem České republiky. Případné spory budou řešeny příslušnými soudy ČR.</p>
 
             <p className="text-sm text-[var(--muted)]/60 pt-4">freli s.r.o., Jimlín 230, 440 01 Jimlín, IČ: 03927385</p>
           </article>

@@ -66,7 +66,9 @@ export default function GdprPage() {
               <li><strong className="text-[var(--foreground)] font-medium">WEDOS Internet, a.s.</strong> — hosting</li>
               <li><strong className="text-[var(--foreground)] font-medium">Google Analytics</strong> — statistiky návštěvnosti</li>
               <li><strong className="text-[var(--foreground)] font-medium">Ecomail</strong> — e-mailový marketing</li>
-              <li><strong className="text-[var(--foreground)] font-medium">Stripe Payments Europe</strong> — platební brána</li>
+              <li><strong className="text-[var(--foreground)] font-medium">Vercel Inc.</strong> — provoz webu</li>
+              <li><strong className="text-[var(--foreground)] font-medium">Resend</strong> — odesílání potvrzení (např. o odstoupení od smlouvy)</li>
+              <li><strong className="text-[var(--foreground)] font-medium">SimpleShop</strong> — objednávky a faktury</li>
             </ul>
 
             <h2 className="font-heading text-2xl font-semibold text-[var(--foreground)] pt-6">Vaše práva</h2>
@@ -78,7 +80,7 @@ export default function GdprPage() {
             <h2 className="font-heading text-2xl font-semibold text-[var(--foreground)] pt-6">Zabezpečení</h2>
             <p>Vaše osobní údaje chráníme v maximální možné míře pomocí moderních technologií. Přijali jsme a udržujeme veškerá možná technická a organizační opatření, která zamezují zneužití, poškození nebo zničení vašich osobních údajů.</p>
 
-            <p className="text-sm text-[var(--muted)]/60 pt-4">Tyto zásady jsou platné a účinné od 25. 5. 2018. Správce si vyhrazuje právo tyto zásady změnit.</p>
+            <p className="text-sm text-[var(--muted)]/60 pt-4">Tyto zásady jsou platné a účinné od 25. 5. 2018, naposledy aktualizované 8. 12. 2026. Správce si vyhrazuje právo tyto zásady změnit.</p>
           </article>
 
           <div className="mt-16 pt-10 border-t border-[var(--cream-dark)]">
