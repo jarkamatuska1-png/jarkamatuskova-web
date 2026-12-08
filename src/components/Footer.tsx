@@ -42,6 +42,10 @@ export default function Footer() {
               Obchodní podmínky
             </Link>
             <span className="text-[var(--gold-light)]">·</span>
+            <Link href="/odstoupeni-od-smlouvy" className="hover:text-[var(--gold)] transition-colors">
+              Odstoupit od smlouvy
+            </Link>
+            <span className="text-[var(--gold-light)]">·</span>
             <Link href="/podcasty" className="hover:text-[var(--gold)] transition-colors">
               Podcasty
             </Link>
