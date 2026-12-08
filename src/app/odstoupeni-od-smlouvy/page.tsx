@@ -1,11 +1,11 @@
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import Link from "next/link";
+import OdstoupeniFormular from "@/components/OdstoupeniFormular";
 
 export const metadata = {
-  title: "Vzorový formulář pro odstoupení od smlouvy | Jarka Matušková",
-  description: "Vzorový formulář pro odstoupení od smlouvy o dodání digitálního obsahu — freli s.r.o.",
-  robots: { index: false, follow: false },
+  title: "Odstoupit od smlouvy | Jarka Matušková",
+  description: "Odstoupení od smlouvy online — freli s.r.o. Vyplníte, potvrdíte a hned dostanete potvrzení e-mailem.",
 };
 
 // Vzor podle přílohy nařízení vlády č. 363/2013 Sb., upravený pro digitální obsah (30. 11. 2026).
@@ -36,7 +36,15 @@ export default function OdstoupeniPage() {
 
           <article className="prose prose-sm max-w-none text-[var(--muted)] leading-relaxed font-light space-y-6 text-[1.05rem]">
             <p>
-              Tento formulář vyplňte a pošlete jen v případě, že chcete odstoupit od smlouvy. Nemusíte ho použít,
+              Chcete-li odstoupit od smlouvy uzavřené na tomto webu nebo přes naši objednávku, stačí tlačítko níže.
+              Vyplníte pár údajů, odstoupení potvrdíte a hned Vám e-mailem přijde potvrzení s jeho obsahem, datem a časem.
+            </p>
+            <div className="not-prose py-2">
+              <OdstoupeniFormular />
+            </div>
+            <h2 className="font-heading text-2xl font-semibold text-[var(--foreground)] pt-8">Vzorový formulář (k tisku)</h2>
+            <p>
+              Tento formulář vyplňte a pošlete jen v případě, že chcete odstoupit od smlouvy jinak než tlačítkem výše. Nemusíte ho použít,
               stačí jakékoli jednoznačné prohlášení zaslané na{" "}
               <a href="mailto:matuskova@freli.cz" className="text-[var(--gold)] hover:text-[var(--gold-dark)]">matuskova@freli.cz</a>.
               Kdy právo odstoupit trvá a kdy zaniká, popisuje článek VII{" "}
