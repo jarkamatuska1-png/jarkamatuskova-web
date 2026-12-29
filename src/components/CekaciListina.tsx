@@ -9,12 +9,14 @@ export default function CekaciListina({
   etapa,
   tlacitko,
   nazev,
+  rovnouOtevrena = false,
 }: {
   etapa: "narovnani" | "prehled" | "tvoreni" | "skola";
   tlacitko: string;
   nazev: string;
+  rovnouOtevrena?: boolean; // pole na e-mail je vidět hned, bez kliknutí
 }) {
-  const [otevreno, setOtevreno] = useState(false);
+  const [otevreno, setOtevreno] = useState(rovnouOtevrena);
   const [email, setEmail] = useState("");
   const [website, setWebsite] = useState(""); // honeypot – lidé nevyplní, roboti ano
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
@@ -74,7 +76,7 @@ export default function CekaciListina({
           id={`cekaci-${etapa}`}
           type="email"
           required
-          autoFocus
+          autoFocus={!rovnouOtevrena}
           placeholder="tvuj@email.cz"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
