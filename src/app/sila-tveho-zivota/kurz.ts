@@ -44,6 +44,7 @@ export const OTAZKY = [
   { otazka: "Už jsem toho zkoušela tolik. Proč by tohle mělo být jiné?", odpoved: "Protože tě tu nikdo nebude opravovat. Nejsi rozbitá. Podíváš se, odkud tvoje věty pocházejí a čí hlas v tobě mluví. A když to jednou uvidíš, už to nejde neuvidět." },
   { otazka: "Je to pro mě, i když jsem nebyla ve výzvě ani na webináři?", odpoved: "Ano. Kurz je samostatný a začneš ho tam, kde právě stojíš." },
   { otazka: "Co když nemůžu na živé setkání?", odpoved: "Nevadí. Záznam ti přijde e-mailem ještě ten večer. Otázku mi můžeš napsat předem do skupiny a já na ni odpovím." },
+  { otazka: "Jak dlouho budu mít kurz k dispozici?", odpoved: "Dva měsíce od konce kurzu, tedy do 7. dubna 2027. Můžeš se k videím, pracovním listům i záznamům z živých setkání v klidu vracet." },
   { otazka: "Co když nemám Facebook?", odpoved: "Videa, pracovní listy i odkazy na živá setkání chodí e-mailem, takže projdeš celý kurz i bez něj. Jen budeš bez povídání ve skupině." },
   { otazka: "Jak se platí?", odpoved: "Převodem nebo přes QR kód. Všechny údaje dostaneš hned po přihlášení. Cena 2 900 Kč je konečná, včetně DPH." },
   { otazka: "Nahrazuje kurz péči lékaře nebo psychologa?", odpoved: "Nenahrazuje. Jestli teď procházíš něčím hodně těžkým, buď prosím nejdřív ve spojení s odborníkem. Kurz ti neuteče." },
