@@ -41,13 +41,14 @@ export default function VyzvaPage() {
           <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 md:gap-16 items-start">
             <div>
               <p className="text-xs tracking-[0.3em] uppercase text-[var(--gold)] mb-5 leading-relaxed">
-                Výzva zdarma · {VYZVA.obdobi} · v uzavřené skupině
+                Výzva zdarma · {VYZVA.obdobi} · e-mailem nebo ve skupině na Facebooku
               </p>
               <h1 className="font-heading text-4xl md:text-5xl font-semibold text-[var(--foreground)] leading-tight mb-8">
                 {VYZVA.nazev}.{" "}
                 <span className="italic text-[var(--gold)]">{VYZVA.podtitul}</span>.
               </h1>
               <div className="space-y-5 text-[var(--muted)] leading-relaxed font-light text-[16px] max-w-md">
+                <p>Říkáš ano, a uvnitř křičíš ne?</p>
                 <p>
                   Celý rok jsi skládala život ostatním. Uvařit, vyzvednout,
                   zavolat, usmát se, nic nechtít. A ten tvůj zůstal někde dole,
@@ -65,7 +66,7 @@ export default function VyzvaPage() {
               </div>
             </div>
             <div className="flex flex-col gap-10">
-              <div className="flex justify-center">
+              <div className="flex flex-col items-center gap-6">
                 <Image
                   src="/images/jarka-portret.jpg"
                   alt="Jarka Matušková"
@@ -74,6 +75,10 @@ export default function VyzvaPage() {
                   priority
                   className="w-full max-w-[220px] md:max-w-[280px] h-auto"
                 />
+                <p className="text-[var(--muted)] leading-relaxed font-light text-[16px] text-center max-w-md">
+                  Jsem Jarka Matušková, autorka metody JIH®. Patnáct let provázím
+                  ženy, které se samy sobě někde cestou ztratily.
+                </p>
               </div>
               <VyzvaForm />
             </div>
@@ -129,8 +134,8 @@ export default function VyzvaPage() {
                 v tobě pohnulo. Nemusíš ale nic. Stačí, že se díváš.
               </p>
               <p>
-                Je to zdarma a nic po tobě nebudu chtít. Na webináři na konci ti
-                řeknu, jak se mnou můžeš jít dál, když budeš chtít.
+                Výzva je zdarma celá. Na webináři ti pak řeknu i o kurzu, který na
+                ni navazuje. Jestli půjdeš dál, je na tobě.
               </p>
             </div>
             <p className="font-heading text-2xl md:text-3xl text-[var(--foreground)] text-center leading-snug mt-16">

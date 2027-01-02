@@ -8,7 +8,7 @@ export default function ZPopelkyUvod() {
     <section className="relative md:min-h-screen flex flex-col md:flex-row bg-white overflow-hidden pt-16 md:pt-0">
 
       {/* Levá část — text */}
-      <div className="flex-1 flex flex-col justify-center px-8 md:pl-16 lg:pl-24 md:pr-12 py-14 md:py-0 z-10 order-2 md:order-1">
+      <div className="flex-1 flex flex-col justify-center px-8 md:pl-16 lg:pl-24 md:pr-12 py-14 md:pt-24 md:pb-12 z-10 order-2 md:order-1">
         <div className="max-w-md">
 
           <div className="flex items-center gap-4 mb-10">
@@ -37,6 +37,19 @@ export default function ZPopelkyUvod() {
             <p className="text-base md:text-lg text-[var(--foreground)] leading-relaxed font-light">
               Vím, kdo jsem, a&nbsp;vím, kdo jsi ty. A&nbsp;věř, že kdybys viděla to,
               co vidím já, nikdy bys o&nbsp;sobě nepochybovala.
+            </p>
+          </div>
+
+          {/* Lednová výzva 12.–18. 1. 2027. Po 12. 1. se zeptat Jarky, jestli má odkaz zůstat, nebo zmizet. */}
+          <div className="flex flex-col items-start gap-3 mb-10">
+            <a
+              href="/vyzva"
+              className="inline-block px-10 py-4 bg-[var(--gold)] text-white text-[10px] tracking-[0.3em] uppercase font-medium hover:bg-[var(--gold-dark)] transition-colors duration-300 text-center"
+            >
+              Přidej se k výzvě zdarma
+            </a>
+            <p className="text-[15px] text-[var(--foreground)] font-light leading-relaxed">
+              Od 12. do 18.&nbsp;ledna. Sedm dní jen pro tebe, deset minut denně.
             </p>
           </div>
 
